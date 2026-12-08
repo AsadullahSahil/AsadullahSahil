@@ -1,72 +1,64 @@
-# Hey, I'm Sahil 👋
+# Hi, I'm Sahil 👋
 
-### Frontend Developer | Web Development Instructor
+### Full-Stack Developer & Web Development Instructor
 
-I'm a frontend developer passionate about creating modern, responsive, and user-friendly web experiences.
+I build modern, responsive, and user-focused web experiences, with a strong focus on clean code, thoughtful UI, and maintainable architecture.
 
-I enjoy turning ideas into real-world projects, exploring modern web technologies, and sharing practical programming knowledge with others.
-
-Through **SahilDoesCode**, I share coding tutorials, development tips, projects, and my journey in web development.
+Through **[SahilDoesCode](https://sahil-does-code.netlify.app)**, I showcase my development work, share programming knowledge, and contribute to building practical digital experiences.
 
 ---
 
-### 🚀 Technologies & Tools
+### 🛠️ Technologies & Tools
 
-**Frontend Development**
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+**Languages & Frontend**
+- HTML5 · CSS3 · JavaScript (ES6+)
 - TypeScript
 - React
 - Next.js
 - Tailwind CSS
 
 **Development Tools**
-
 - Git & GitHub
 - VS Code
 - npm
 
 ---
 
-### 💻 Featured Projects
+### 💻 Selected Project Work
 
-**MyRadiantProject**
+A selection of projects I contributed to during my work with **Milestone Institute**.
+
+**[Human Medical Labs](https://sahil-does-code.netlify.app/work/human-medical-labs)**
+- A web development project built with Next.js and TypeScript.
+
+**[Umbrella ERP Landing Page](https://sahil-does-code.netlify.app/work/umbrella-erp)**
+- A modern landing page project for an ERP solution, built with Next.js and TypeScript.
+
+**[MyRadiantProject](https://sahil-does-code.netlify.app/work/my-radiant-project)**
 - A SaaS-style marketing website built with Next.js and TypeScript.
-- Includes homepage, pricing, blog, company and login sections.
-- Uses Tailwind CSS and animation libraries.
-
-**Umbrella-ERP-Landing-Page**
-- An ERP landing page project built with Next.js and TypeScript.
-
-**Human-Medical-Labs**
-- A web project built with Next.js and TypeScript.
+- Includes homepage, pricing, blog, company, and login sections.
 
 ---
 
-### 🎯 What I'm Focused On
+### 🎯 What I Do
 
-- Building modern web applications.
-- Writing clean, maintainable code.
-- Improving frontend architecture and development practices.
-- Exploring full-stack development.
-- Building practical projects that solve real problems.
-- Sharing knowledge with the developer community.
+- Website Development
+- Frontend Development
+- Full-Stack Web Development
+- Website Redesign
+- HTML & CSS Training
 
----
-
-### 🌍 Connect With Me
-
-- GitHub: [@AsadullahSahil](https://github.com/AsadullahSahil)
-- Brand: SahilDoesCode
-
-**Languages:** English | دری | پښتو
+I'm particularly interested in building useful products, improving development workflows, and creating reliable web applications.
 
 ---
 
-### 💡 My Philosophy
+### 🌐 Find Me Online
 
-**Learn. Build. Grow. Together.**
+- **Portfolio:** [sahil-does-code.netlify.app](https://sahil-does-code.netlify.app)
+- **LinkedIn:** [linkedin.com/in/sahildoescode](https://www.linkedin.com/in/sahildoescode/)
+- **GitHub:** [@AsadullahSahil](https://github.com/AsadullahSahil)
+- **Email:** [sahildoescode@gmail.com](mailto:sahildoescode@gmail.com)
 
-Always learning. Always building. Always improving.
+---
+
+*Building useful things for the web, one project at a time.*
